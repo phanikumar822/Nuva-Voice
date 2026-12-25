@@ -12,10 +12,6 @@ Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
 [![Windows and macOS](https://img.shields.io/badge/OS-Windows%20%2B%20macOS-0e7490?style=flat-square)](#download)
 [![MIT license](https://img.shields.io/badge/license-MIT-475569?style=flat-square)](LICENSE)
 
-<img src="media/nuva-demo.gif" width="840" alt="Nuva opens Chrome, scrolls, chooses the right Review button, types and saves a trip note, moves the window left, saves a screenshot and opens a tab." />
-
-<sub>Nuva v0.9.2 · Scripted commands, real desktop actions</sub>
-
 </div>
 
 ## Download
@@ -37,22 +33,14 @@ Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
 
 **Ctrl + Space** toggles the floating bar. **Esc** stops the current task. [More commands](releases/v0.9.2.md)
 
-## GitHub stars
-
-<div align="center">
-  <a href="https://github.com/AryaBandhu/nuva/stargazers"><img src="media/nuva-stars.svg" width="840" alt="Nuva reached 307 GitHub stars between 17 and 20 December 2026" /></a>
-</div>
-
 ## Set up Nuva
 
-| 1 · Connect a model | 2 · Enable voice on Windows |
-| --- | --- |
-| [![Connections with the Add API key button](media/connections.png)](media/connections.png) | [![Voice settings with the wake mode and Enable Hey Nuva button](media/hey-nuva.png)](media/hey-nuva.png) |
-| **Connections → Add API key** → **Choose model** | **Voice → Start AI voice after wake** → **Enable “Hey Nuva”** |
+1. **Connect a model:** **Connections → Add API key** → **Choose model**
+2. **Enable voice on Windows:** **Voice → Start AI voice after wake** → **Enable “Hey Nuva”**
 
 Select your mic under **Voice → Audio input**. Click **Test microphone** and speak for six seconds. The test stays on your device.
 
-On Mac, use the microphone or type on [Home](media/dashboard-dark.png). [More screenshots](docs/guide.md#screenshots)
+On Mac, use the microphone or type on **Home**.
 
 ## API keys
 

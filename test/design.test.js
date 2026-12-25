@@ -185,13 +185,8 @@ test("Nuva styles gain no raw colors, text sizes or corners", () => {
     );
   }
 });
-test("Nuva README uses the local animated demo and Nuva release downloads", () => {
+test("Nuva README lists Nuva release downloads", () => {
   const page = fs.readFileSync(path.join(current.root, "README.md"), "utf8");
-  const gif = "media/nuva-demo.gif";
-  assert.ok(page.includes('src="' + gif + '"'));
-  const bytes = fs.readFileSync(path.join(current.root, gif));
-  assert.equal(bytes.subarray(0, 6).toString(), "GIF89a");
-  assert.ok(bytes.includes("NETSCAPE2.0"));
   for (const download of [
     "Nuva-Windows-Setup.exe",
     "Nuva-Windows-Portable.zip",
