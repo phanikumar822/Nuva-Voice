@@ -35,12 +35,19 @@ Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
 
 ## Set up Nuva
 
-1. **Connect a model:** **Connections → Add API key** → **Choose model**
-2. **Enable voice on Windows:** **Voice → Start AI voice after wake** → **Enable “Hey Nuva”**
+### 1 · Connect an AI model
 
-Select your mic under **Voice → Audio input**. Click **Test microphone** and speak for six seconds. The test stays on your device.
+Open **Connections** in the Nuva sidebar, click **Add API key**, paste a key from a supported provider (Gemini, OpenRouter, or OpenAI), and select **Choose model** to pick a vision-capable model (or a Live voice model). You can add keys from multiple providers so Nuva automatically fails over if one hits a rate limit or outage.
 
-On Mac, use the microphone or type on **Home**.
+### 2 · Enable voice on Windows
+
+Open **Voice** in the Nuva sidebar, select **Start AI voice after wake**, and click **Enable “Hey Nuva”** so you can trigger Nuva completely hands-free. Wake-word detection runs locally on your PC—audio is only sent to your chosen AI provider after you wake Nuva.
+
+### 3 · Check your microphone
+
+Under **Voice → Audio input**, choose your microphone, click **Test microphone**, and speak for six seconds to confirm input levels. This test stays entirely on your device.
+
+On Mac, use the microphone button or type commands directly from **Home**.
 
 ## API keys
 
